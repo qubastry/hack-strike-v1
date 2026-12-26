@@ -1,1 +1,1 @@
-# hack-strike-v1
+# hack-strike-v0,5
